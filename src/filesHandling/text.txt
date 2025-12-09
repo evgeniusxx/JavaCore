@@ -1,0 +1,4 @@
+roses are red
+violets are blue
+i'm learning java
+that's what i should do
